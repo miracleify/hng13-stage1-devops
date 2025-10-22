@@ -1,0 +1,1 @@
+“Script tested locally using Docker on macOS. To fully work, a remote Ubuntu server with SSH access is required.”
